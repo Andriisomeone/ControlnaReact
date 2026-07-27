@@ -8,8 +8,8 @@
 
 Для тестування та перевірки проєкту використовується тестовий ключ TMDB:
 
-* **API Key:** `f3b14643c162608bd576063ebbc21a48`
-* Ключ також збережений у файлі `.env.example`.
+* **API Key:** `593873d3cb1c8c91ee665b09306ac08b`
+* Ключ також збережений у файлі `.env`.
 
 ---
 
@@ -17,5 +17,5 @@
 
 1. **Клонування репозиторію:**
    ```bash
-   git clone <посилання_на_ваш_репозиторій>
+   git clone <https://github.com/Andriisomeone/ControlnaReact>
    cd the-movies-app
